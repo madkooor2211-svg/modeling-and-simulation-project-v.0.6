@@ -1,5 +1,0 @@
-streamlit
-simpy
-numpy
-pandas
-altair
