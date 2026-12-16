@@ -66,3 +66,13 @@ Python · SimPy · NumPy · pandas · Streamlit · Altair
 ## Team
 
 Add your team members' names here.
+1-Ahmed Madkour Bakr
+2-Joy Nashaat Shafik
+3-Abanoub Nasr Lamay
+4-Nadeen Emad Eldin
+5-Mary Raafat Hassn
+6-Aya AbdelMoneim
+7-Roaa Amged Ahmed 
+8-Jihad wael khalaf
+9-Mariam ismail
+10-Rawan Ayman
